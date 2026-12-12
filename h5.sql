@@ -1,10 +1,3 @@
-CREATE TABLE boook (
-    id INT PRIMARY KEY,
-    title VARCHAR(100),
-    author VARCHAR(100),
-    price INT,
-    stock INT
-);
 
 INSERT INTO boook (id, title, author, price, stock)
 VALUES

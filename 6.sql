@@ -1,20 +1,3 @@
-CREATE TABLE boks (
-    id INT PRIMARY KEY,
-    title VARCHAR(255),
-    author VARCHAR(255),
-    genre VARCHAR(100),
-    price DECIMAL(10, 2),
-    copies_sold INT
-);
-
-CREATE TABLE bestsellers (
-    id INT PRIMARY KEY,
-    title VARCHAR(255),
-    author VARCHAR(255),
-    genre VARCHAR(100),
-    price DECIMAL(10, 2),
-    copies_sold INT
-);
 
 INSERT INTO boks (id, title, author, genre, price, copies_sold)
 VALUES

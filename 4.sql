@@ -1,8 +1,3 @@
-ALTER TABLE book
-ADD COLUMN title VARCHAR(255),
-ADD COLUMN author VARCHAR(255),
-ADD COLUMN price INT,
-ADD COLUMN stock INT;
 
 INSERT INTO book (id, title, author, price, stock)
 VALUES

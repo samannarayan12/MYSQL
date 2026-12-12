@@ -1,10 +1,3 @@
-CREATE TABLE mobiles (
-    id INT PRIMARY KEY,
-    brand VARCHAR(50),
-    model VARCHAR(100),
-    price INT,
-    stock INT
-);
 
 INSERT INTO mobiles (id, brand, model, price, stock)
 VALUES

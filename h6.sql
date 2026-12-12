@@ -1,4 +1,3 @@
-CREATE TABLE movies (id INT PRIMARY KEY, title TEXT, genre TEXT, release_year INT, rating DECIMAL(3,1), box_office INT);
 
 INSERT INTO movies VALUES
 (1,'Inception','Sci-Fi',2010,8.8,825),

@@ -1,10 +1,3 @@
-CREATE TABLE `student enrollment database` (
-    id INT,
-    name VARCHAR(255),
-    course VARCHAR(255),
-    fees_paid INT,
-    status VARCHAR(8)
-);
 
 INSERT INTO `student enrollment database` (id, name, course, fees_paid, status)
 VALUES
